@@ -79,13 +79,11 @@ PRODUCT_PACKAGES += \
     sensors.sensorhub \
     libswdap \
     android.hardware.gnss@2.0-impl \
-    camera.exynos9820 \
     gps.default \
     vendor.samsung.hardware.gnss@2.0-impl \
     libTOFProc_interface \
     libbauthserver \
     libbauthtzcommon \
-    libexynoscamera3 \
     libiu456_datapath_processor \
     libstork_shared \
     libvkmanager_vendor \
